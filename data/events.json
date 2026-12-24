@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T01:00:57.727474Z",
-  "total": 73,
+  "generated_at": "2026-12-24T09:38:51.026040Z",
+  "total": 72,
   "sources": {
     "TSA": 60,
-    "PAIN": 13,
+    "PAIN": 14,
     "RAPM": 18,
     "TSCVA": 14,
     "TWERAS": 11,
@@ -18,7 +18,7 @@
   "tiers": {
     "recommended": 26,
     "candidate": 9,
-    "skipped": 38
+    "skipped": 37
   },
   "events": [
     {
@@ -27,7 +27,7 @@
       "source": "TSA",
       "category": "學術活動",
       "url": "https://www.anesth.org.tw/events/content.asp?ID=3148&EduType=2",
-      "scraped_at": "2026-12-24T01:00:12Z",
+      "scraped_at": "2026-12-24T09:38:05Z",
       "score": 3,
       "tags": [
         "月會"
@@ -52,7 +52,7 @@
       "source": "TSA",
       "category": "學術活動",
       "url": "https://www.anesth.org.tw/events/content.asp?ID=3159&EduType=2",
-      "scraped_at": "2026-12-24T01:00:12Z",
+      "scraped_at": "2026-12-24T09:38:05Z",
       "score": 3,
       "tags": [
         "月會"
@@ -77,7 +77,7 @@
       "source": "TSA",
       "category": "學術活動",
       "url": "https://www.anesth.org.tw/events/content.asp?ID=3157&EduType=2",
-      "scraped_at": "2026-12-24T01:00:12Z",
+      "scraped_at": "2026-12-24T09:38:05Z",
       "score": 3,
       "tags": [
         "月會"
@@ -102,7 +102,7 @@
       "source": "TSA",
       "category": "學術活動",
       "url": "https://www.anesth.org.tw/events/content.asp?ID=3158&EduType=5",
-      "scraped_at": "2026-12-24T01:00:12Z",
+      "scraped_at": "2026-12-24T09:38:05Z",
       "score": 3,
       "tags": [
         "疼痛"
@@ -127,7 +127,7 @@
       "source": "TSA",
       "category": "學術活動",
       "url": "https://www.anesth.org.tw/events/content.asp?ID=3156&EduType=5",
-      "scraped_at": "2026-12-24T01:00:12Z",
+      "scraped_at": "2026-12-24T09:38:05Z",
       "score": 5,
       "tags": [
         "年會 / 研討會",
@@ -157,7 +157,7 @@
       "source": "TWERAS",
       "category": "ERAS・周術期",
       "url": "https://tweras.org/2026-12-19-%e5%8f%b0%e7%81%a3%e9%ba%bb%e9%86%89%e9%86%ab%e5%ad%b8%e6%9c%83-%e9%9b%b2%e5%98%89%e5%8d%80%e8%81%af%e5%90%88%e8%a8%8e%e8%ab%96%e6%9c%83/",
-      "scraped_at": "2026-12-24T01:00:46Z",
+      "scraped_at": "2026-12-24T09:38:48Z",
       "score": 3,
       "tags": [
         "月會"
@@ -182,7 +182,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 3,
       "tags": [
         "疼痛"
@@ -207,7 +207,7 @@
       "source": "TSA",
       "category": "學術活動",
       "url": "https://www.anesth.org.tw/events/content.asp?ID=3149&EduType=5",
-      "scraped_at": "2026-12-24T01:00:12Z",
+      "scraped_at": "2026-12-24T09:38:05Z",
       "score": 6,
       "tags": [
         "年會 / 研討會",
@@ -237,7 +237,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 6,
       "tags": [
         "年會 / 研討會",
@@ -267,7 +267,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 4,
       "tags": [
         "超音波 / POCUS",
@@ -297,7 +297,7 @@
       "source": "TSCCM",
       "category": "重症・ACLS",
       "url": "https://www.tsccm.org.tw/od/Academic/index.asp?act_kindid=1",
-      "scraped_at": "2026-12-24T01:00:56Z",
+      "scraped_at": "2026-12-24T09:38:50Z",
       "score": 4,
       "tags": [
         "重症 / 急救",
@@ -327,7 +327,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 7,
       "tags": [
         "工作坊 / 實作",
@@ -362,7 +362,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 6,
       "tags": [
         "工作坊 / 實作",
@@ -392,7 +392,7 @@
       "source": "RAPM",
       "category": "區域麻醉・疼痛介入",
       "url": "https://rapm.org.tw/news-detail/35",
-      "scraped_at": "2026-12-24T01:00:18Z",
+      "scraped_at": "2026-12-24T09:38:15Z",
       "posted": "2026-12-11",
       "score": 6,
       "tags": [
@@ -423,7 +423,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 4,
       "tags": [
         "超音波 / POCUS",
@@ -453,7 +453,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 4,
       "tags": [
         "超音波 / POCUS",
@@ -483,7 +483,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 9,
       "tags": [
         "區域麻醉 / 神經阻斷",
@@ -523,7 +523,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 4,
       "tags": [
         "超音波 / POCUS",
@@ -553,7 +553,7 @@
       "source": "疼痛醫學會",
       "category": "學術活動",
       "url": "https://pain.org.tw/index.php/news_page/news_page2_content",
-      "scraped_at": "2026-12-24T01:00:16Z",
+      "scraped_at": "2026-12-24T09:38:13Z",
       "score": 4,
       "tags": [
         "超音波 / POCUS",
@@ -583,7 +583,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.tw/continuing-education/other-academic-activities/428-116-06-28-2026-eras.html",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:47Z",
       "date_inferred": true,
       "score": 6,
       "tags": [
@@ -609,12 +609,26 @@
       "first_seen": ""
     },
     {
+      "title": "台灣麻醉醫學會第三十四屆林至芃理事長暨全體理監事/功能委員會及秘書處敬祝您聖誕快樂&2027新年快樂",
+      "date": "",
+      "source": "TSA",
+      "category": "學會公告",
+      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2338",
+      "scraped_at": "2026-12-24T09:38:08Z",
+      "score": 0,
+      "tags": [],
+      "why": [],
+      "tier": "skipped",
+      "id": "63406b322656",
+      "first_seen": "2026-12-24"
+    },
+    {
       "title": "116年住院醫師ITE考試日期/麻醉科專科醫師甄審日期公告",
       "date": "",
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2336",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": 1,
       "tags": [
         "專科甄審 / 考試"
@@ -635,7 +649,7 @@
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2323",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": -4,
       "tags": [
         "neg:名單 / 人事公告"
@@ -656,7 +670,7 @@
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2326",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": 2,
       "tags": [
         "鎮靜 / 靜脈麻醉"
@@ -677,7 +691,7 @@
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2322",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": 1,
       "tags": [
         "專科甄審 / 考試"
@@ -698,7 +712,7 @@
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2319",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": -4,
       "tags": [
         "neg:名單 / 人事公告"
@@ -714,137 +728,12 @@
       "first_seen": ""
     },
     {
-      "title": "11/8場次取消_台灣麻醉醫學會2026年健康台灣深耕計畫暨特管法輕中度鎮靜課程_8/23(台中中山場), 9/13(台北萬芳場),9/20,",
-      "date": "",
-      "source": "TSA",
-      "category": "學會公告",
-      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2294",
-      "scraped_at": "2026-12-24T01:00:13Z",
-      "score": -1,
-      "tags": [
-        "鎮靜 / 靜脈麻醉",
-        "課程 / 繼續教育",
-        "neg:取消 / 停辦"
-      ],
-      "why": [
-        [
-          "鎮靜 / 靜脈麻醉",
-          2
-        ],
-        [
-          "課程 / 繼續教育",
-          1
-        ],
-        [
-          "取消 / 停辦",
-          -4
-        ]
-      ],
-      "tier": "skipped",
-      "id": "6ea1bb41e054",
-      "first_seen": ""
-    },
-    {
-      "title": "[10.29更新]台灣麻醉醫學會健康台灣深耕計畫 Zoom 線上說明會(10月14日下午4點至4點50分)",
-      "date": "",
-      "source": "TSA",
-      "category": "學會公告",
-      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2318",
-      "scraped_at": "2026-12-24T01:00:13Z",
-      "score": 1,
-      "tags": [
-        "線上"
-      ],
-      "why": [
-        [
-          "線上",
-          1
-        ]
-      ],
-      "tier": "candidate",
-      "id": "eabd594842ea",
-      "first_seen": ""
-    },
-    {
-      "title": "[專科甄審]115年麻醉專科醫師甄審初審結果公告",
-      "date": "",
-      "source": "TSA",
-      "category": "學會公告",
-      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2317",
-      "scraped_at": "2026-12-24T01:00:13Z",
-      "score": 1,
-      "tags": [
-        "專科甄審 / 考試"
-      ],
-      "why": [
-        [
-          "專科甄審 / 考試",
-          1
-        ]
-      ],
-      "tier": "candidate",
-      "id": "959664487455",
-      "first_seen": ""
-    },
-    {
-      "title": "[2026年健康台灣深耕計畫暨特管法輕中度鎮靜課程] 9月20日高醫場完訓名單暨證書申請公告",
-      "date": "",
-      "source": "TSA",
-      "category": "學會公告",
-      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2316",
-      "scraped_at": "2026-12-24T01:00:13Z",
-      "score": -1,
-      "tags": [
-        "鎮靜 / 靜脈麻醉",
-        "課程 / 繼續教育",
-        "neg:名單 / 人事公告"
-      ],
-      "why": [
-        [
-          "鎮靜 / 靜脈麻醉",
-          2
-        ],
-        [
-          "課程 / 繼續教育",
-          1
-        ],
-        [
-          "名單 / 人事公告",
-          -4
-        ]
-      ],
-      "tier": "skipped",
-      "id": "c79ebb179935",
-      "first_seen": ""
-    },
-    {
-      "title": "台灣麻醉醫學會第三十四屆理監事選舉結果(115.09.29更新)",
-      "date": "",
-      "source": "TSA",
-      "category": "學會公告",
-      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2314",
-      "scraped_at": "2026-12-24T01:00:13Z",
-      "score": -4,
-      "tags": [
-        "neg:名單 / 人事公告"
-      ],
-      "why": [
-        [
-          "名單 / 人事公告",
-          -4
-        ]
-      ],
-      "tier": "skipped",
-      "id": "7a7b82982979",
-      "first_seen": ""
-    },
-    {
       "title": "[訓練醫院]115R1第一~三階段第四次名​單公告(正備取異動)",
       "date": "",
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2278",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": -3,
       "tags": [
         "課程 / 繼續教育",
@@ -870,7 +759,7 @@
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2311",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": -1,
       "tags": [
         "鎮靜 / 靜脈麻醉",
@@ -901,7 +790,7 @@
       "source": "TSA",
       "category": "學會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2306",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:08Z",
       "score": -1,
       "tags": [
         "鎮靜 / 靜脈麻醉",
@@ -927,12 +816,85 @@
       "first_seen": ""
     },
     {
+      "title": "[2026年健康台灣深耕計畫暨特管法輕中度鎮靜課程] 6月21日三總場完訓名單暨證書申請公告",
+      "date": "",
+      "source": "TSA",
+      "category": "學會公告",
+      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2286",
+      "scraped_at": "2026-12-24T09:38:08Z",
+      "score": -1,
+      "tags": [
+        "鎮靜 / 靜脈麻醉",
+        "課程 / 繼續教育",
+        "neg:名單 / 人事公告"
+      ],
+      "why": [
+        [
+          "鎮靜 / 靜脈麻醉",
+          2
+        ],
+        [
+          "課程 / 繼續教育",
+          1
+        ],
+        [
+          "名單 / 人事公告",
+          -4
+        ]
+      ],
+      "tier": "skipped",
+      "id": "6e6b71df62c4",
+      "first_seen": ""
+    },
+    {
+      "title": "115年麻醉科專科醫師甄審命題範圍公告",
+      "date": "",
+      "source": "TSA",
+      "category": "學會公告",
+      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2276",
+      "scraped_at": "2026-12-24T09:38:08Z",
+      "score": 1,
+      "tags": [
+        "專科甄審 / 考試"
+      ],
+      "why": [
+        [
+          "專科甄審 / 考試",
+          1
+        ]
+      ],
+      "tier": "candidate",
+      "id": "502006d7b945",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "title": "115年麻醉科專科醫師甄審日期/命題範圍公告",
+      "date": "",
+      "source": "TSA",
+      "category": "學會公告",
+      "url": "https://www.anesth.org.tw/news/content.asp?type=1&id=2267",
+      "scraped_at": "2026-12-24T09:38:08Z",
+      "score": 1,
+      "tags": [
+        "專科甄審 / 考試"
+      ],
+      "why": [
+        [
+          "專科甄審 / 考試",
+          1
+        ]
+      ],
+      "tier": "candidate",
+      "id": "a46a81a78cb8",
+      "first_seen": "2026-12-24"
+    },
+    {
       "title": "116年台灣麻醉醫學會分區(北、中、南、東、雲嘉、桃竹苗)聯合討論會排程",
       "date": "",
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=2333",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": 2,
       "tags": [
         "月會"
@@ -953,7 +915,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=2264",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": 2,
       "tags": [
         "月會"
@@ -974,7 +936,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=2154",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1000,7 +962,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=2060",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1026,7 +988,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=1954",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1052,7 +1014,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=876",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1078,7 +1040,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=764",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1104,7 +1066,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=679",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -2,
       "tags": [
         "月會",
@@ -1130,7 +1092,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=669",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1156,7 +1118,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=560",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1182,7 +1144,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=453",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1208,7 +1170,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=343",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": 2,
       "tags": [
         "月會"
@@ -1229,7 +1191,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=333",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1255,7 +1217,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=189",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1281,7 +1243,7 @@
       "source": "TSA",
       "category": "月會資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=4&id=97",
-      "scraped_at": "2026-12-24T01:00:13Z",
+      "scraped_at": "2026-12-24T09:38:09Z",
       "score": -8,
       "tags": [
         "月會",
@@ -1307,7 +1269,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2250",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": -9,
       "tags": [
         "AI / 研究方法",
@@ -1333,7 +1295,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2288",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": 5,
       "tags": [
         "年會 / 研討會",
@@ -1359,7 +1321,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2245",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": 4,
       "tags": [
         "工作坊 / 實作",
@@ -1385,7 +1347,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2236",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": -6,
       "tags": [
         "區域麻醉 / 神經阻斷",
@@ -1416,7 +1378,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2211",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": -7,
       "tags": [
         "重症 / 急救",
@@ -1447,7 +1409,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2197",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": -5,
       "tags": [
         "重症 / 急救",
@@ -1488,7 +1450,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2177",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": 6,
       "tags": [
         "工作坊 / 實作",
@@ -1514,7 +1476,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2172",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": 0,
       "tags": [],
       "why": [],
@@ -1528,7 +1490,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2170",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": 6,
       "tags": [
         "氣道處理",
@@ -1559,7 +1521,7 @@
       "source": "TSA",
       "category": "其他學術資訊",
       "url": "https://www.anesth.org.tw/news/content.asp?type=5&id=2169",
-      "scraped_at": "2026-12-24T01:00:14Z",
+      "scraped_at": "2026-12-24T09:38:11Z",
       "score": -10,
       "tags": [
         "neg:過期資訊"
@@ -1580,7 +1542,7 @@
       "source": "TSA",
       "category": "年會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=9&id=2325",
-      "scraped_at": "2026-12-24T01:00:15Z",
+      "scraped_at": "2026-12-24T09:38:12Z",
       "score": -4,
       "tags": [
         "neg:名單 / 人事公告"
@@ -1601,7 +1563,7 @@
       "source": "TSA",
       "category": "年會公告",
       "url": "https://www.anesth.org.tw/news/content.asp?type=9&id=2324",
-      "scraped_at": "2026-12-24T01:00:15Z",
+      "scraped_at": "2026-12-24T09:38:12Z",
       "score": -1,
       "tags": [
         "年會 / 研討會",
@@ -1627,7 +1589,7 @@
       "source": "RAPM",
       "category": "區域麻醉・疼痛介入",
       "url": "https://rapm.org.tw/news-detail/6",
-      "scraped_at": "2026-12-24T01:00:36Z",
+      "scraped_at": "2026-12-24T09:38:36Z",
       "posted": "2025-10-14",
       "score": -2,
       "tags": [
@@ -1664,7 +1626,7 @@
       "source": "RAPM",
       "category": "區域麻醉・疼痛介入",
       "url": "https://rapm.org.tw/news-detail/4",
-      "scraped_at": "2026-12-24T01:00:42Z",
+      "scraped_at": "2026-12-24T09:38:42Z",
       "posted": "2025-03-27",
       "score": -4,
       "tags": [
@@ -1696,7 +1658,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.tw/continuing-education/academic-activities/436-2026-tscva-2.html",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:46Z",
       "score": -1,
       "tags": [
         "心胸麻醉 / TEE",
@@ -1727,7 +1689,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.tw/continuing-education/academic-activities/434-2026-2.html",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:46Z",
       "score": -2,
       "tags": [
         "心胸麻醉 / TEE",
@@ -1753,7 +1715,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.tw/continuing-education/academic-activities/433-2026.html",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:46Z",
       "score": -1,
       "tags": [
         "心胸麻醉 / TEE",
@@ -1784,7 +1746,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.tw/continuing-education/academic-activities/427-2026-tscva.html",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:46Z",
       "score": 5,
       "tags": [
         "工作坊 / 實作",
@@ -1820,7 +1782,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.facebook.com/tscvaanes/",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:46Z",
       "score": -10,
       "tags": [
         "neg:非活動訊息"
@@ -1841,7 +1803,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.google.com/maps/search/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%97%E8%B7%AF7%E8%99%9F?entry=gmail&source=g",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:47Z",
       "score": 0,
       "tags": [],
       "why": [],
@@ -1855,7 +1817,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "http://www.ths.org.tw/",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:47Z",
       "score": -10,
       "tags": [
         "neg:非活動訊息"
@@ -1876,7 +1838,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.twmailto:yiting@ths.org.tw",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:47Z",
       "score": 0,
       "tags": [],
       "why": [],
@@ -1890,7 +1852,7 @@
       "source": "TSCVA",
       "category": "心臟麻醉",
       "url": "https://www.tscva.org.tw/continuing-education/other-academic-activities/424-ascpalm-2026.html",
-      "scraped_at": "2026-12-24T01:00:45Z",
+      "scraped_at": "2026-12-24T09:38:47Z",
       "score": 0,
       "tags": [],
       "why": [],
@@ -1904,7 +1866,7 @@
       "source": "TWERAS",
       "category": "ERAS・周術期",
       "url": "https://tweras.org/12th-eras-world-congress-singapore/",
-      "scraped_at": "2026-12-24T01:00:46Z",
+      "scraped_at": "2026-12-24T09:38:48Z",
       "score": 5,
       "tags": [
         "年會 / 研討會",
@@ -1930,7 +1892,7 @@
       "source": "TSCCM",
       "category": "重症・ACLS",
       "url": "https://www.tsccm.org.tw/od/Academic/index.asp?act_kindid=1",
-      "scraped_at": "2026-12-24T01:00:56Z",
+      "scraped_at": "2026-12-24T09:38:50Z",
       "score": 2,
       "tags": [
         "線上",
